@@ -1,6 +1,6 @@
 {
   "manifestVersion": "1.0.0",
-  "updatedAt": "2026-02-01T08:00:00Z",
+  "updatedAt": "2026-12-17T03:30:00Z",
   "documents": [
     {
       "documentId": "DOC-INT-SOP-001",
@@ -136,6 +136,21 @@
       "format": "txt",
       "updatedAt": "2024-12-31T17:00:00Z",
       "description": "Dokumen arsip lama yang sudah digantikan oleh SK-INSP/021/2025."
+    },
+    {
+      "documentId": "DOC-PUB-SOP-001",
+      "title": "Standar Operasional Prosedur Inovasi Laporin WA! (Lapor Inspektorat lewat WhatsApp)",
+      "category": "sop",
+      "accessMode": "public",
+      "documentNumber": "477.1/SOP/Insp/DS/2025",
+      "version": "1.0",
+      "effectiveDate": "2025-07-29",
+      "status": "Published",
+      "unitKerja": "Sekretariat Inspektorat Kabupaten Deli Serdang",
+      "sourcePath": "knowledge-base/public/sop/sop-laporin-wa.md",
+      "format": "md",
+      "updatedAt": "2026-12-17T03:30:00Z",
+      "description": "SOP penerimaan, asesmen awal, registrasi, disposisi, klarifikasi, pemeriksaan khusus, dan pelaporan pengaduan masyarakat melalui WhatsApp (Laporin WA!)."
     }
   ]
 }
