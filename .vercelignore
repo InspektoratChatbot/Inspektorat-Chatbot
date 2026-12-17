@@ -1,0 +1,5 @@
+# Jangan sertakan dokumen mentah internal ke bundle deployment publik Vercel
+knowledge-base/internal
+tests
+*.test.ts
+.env*.local

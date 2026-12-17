@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #09172b;
+  --color-navy-900: #0f2744;
+  --color-navy-800: #16365d;
+  --color-navy-700: #1e4678;
+  --color-navy-600: #285a96;
+  --color-navy-100: #e6eef8;
+  --color-navy-50: #f2f6fb;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f4f7fb;
+  color: #0f172a;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}

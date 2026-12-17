@@ -1,0 +1,42 @@
+{
+  "name": "inspektorat-smart-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inspektorat Smart Assistant - Chatbot ASN & Pelayanan Publik berbasis Next.js, Gemini API, dan File-based Knowledge Base",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "kb:extract": "tsx scripts/extract-documents.ts",
+    "kb:build": "tsx scripts/build-knowledge-base.ts",
+    "kb:validate": "tsx scripts/validate-knowledge-base.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^0.511.0",
+    "mammoth": "^1.9.0",
+    "next": "^15.3.3",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.15.0",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "eslint": "^9.26.0",
+    "eslint-config-next": "^15.3.3",
+    "tailwindcss": "^4.1.0",
+    "tesseract.js": "^6.0.1",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}
